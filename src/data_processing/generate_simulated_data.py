@@ -251,7 +251,7 @@ def create_quality_inspections(
             defect_units = int(rng.binomial(units_inspected, p_defect))
             product_type = str(rng.choice(["L", "M", "H"], p=[0.60, 0.30, 0.10]))
             primary_defect = (
-                "None"
+                "No Defect"
                 if defect_units == 0
                 else str(rng.choice(defect_types, p=[0.45, 0.35, 0.20]))
             )
