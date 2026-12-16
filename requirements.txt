@@ -1,0 +1,29 @@
+# Core Data Processing
+pandas
+numpy
+
+# Visualisation
+matplotlib
+seaborn
+plotly
+
+# Machine Learning & Explainability
+scikit-learn
+scipy
+statsmodels
+shap
+joblib
+
+# Database Connectivity (MySQL)
+sqlalchemy
+pymysql
+mysql-connector-python
+
+# Interactive Analysis & Web Application
+jupyter
+ipykernel
+streamlit
+
+# Utilities & Testing
+python-dotenv
+pytest
