@@ -1,0 +1,116 @@
+// ============================================================================
+// FactoryIQ — Power BI DAX Measures
+// Clean, readable measures using safe DIVIDE() — organised by dashboard page.
+// Create a dedicated `_Measures` table in Power BI Desktop to store these.
+// ============================================================================
+
+// --- PAGE 1: EXECUTIVE OVERVIEW (SIMULATED FLEET + AI4I BENCHMARK) ---
+
+Total Actual Production =
+SUM ( fact_machine_performance[total_actual_units] )
+
+Total Planned Production =
+SUM ( fact_machine_performance[total_planned_units] )
+
+Production Efficiency % =
+DIVIDE ( [Total Actual Production], [Total Planned Production], 0 )
+
+Machine Utilisation % =
+DIVIDE (
+    SUM ( fact_machine_performance[total_run_hours] ),
+    SUM ( fact_machine_performance[total_scheduled_hours] ),
+    0
+)
+
+Total Downtime Hours =
+SUM ( fact_machine_performance[total_downtime_hours] )
+
+Downtime Rate % =
+DIVIDE (
+    [Total Downtime Hours],
+    SUM ( fact_machine_performance[total_scheduled_hours] ),
+    0
+)
+
+Total Maintenance Cost =
+SUM ( fact_machine_performance[total_maint_cost_usd] )
+
+Total Downtime Cost =
+SUM ( fact_machine_performance[total_downtime_cost_usd] )
+
+Defect Rate % =
+DIVIDE (
+    SUM ( fact_machine_performance[total_defect_units] ),
+    SUM ( fact_machine_performance[total_units_inspected] ),
+    0
+)
+
+// --- PAGE 2: MACHINE PERFORMANCE (AI4I 2020 BENCHMARK — STANDALONE TABLE) ---
+
+AI4I Observations =
+COUNTROWS ( fact_ai4i_sensor_data )
+
+AI4I Failure Count =
+SUM ( fact_ai4i_sensor_data[machine_failure] )
+
+AI4I Failure Rate % =
+DIVIDE ( [AI4I Failure Count], [AI4I Observations], 0 )
+
+AI4I Avg Temp Diff (K) =
+AVERAGE ( fact_ai4i_sensor_data[temp_diff_k] )
+
+AI4I Avg Torque (Nm) =
+AVERAGE ( fact_ai4i_sensor_data[torque_nm] )
+
+AI4I Avg Power (W) =
+AVERAGE ( fact_ai4i_sensor_data[power_w] )
+
+// --- PAGE 3: MAINTENANCE & COST (SIMULATED FLEET) ---
+
+Unplanned Failures =
+SUM ( fact_machine_performance[unplanned_failure_count] )
+
+Fleet MTBF (Hours) =
+DIVIDE (
+    SUM ( fact_machine_performance[total_run_hours] ),
+    [Unplanned Failures],
+    BLANK ()
+)
+
+Fleet MTTR (Hours) =
+DIVIDE (
+    SUM ( fact_machine_performance[unplanned_downtime_hours] ),
+    [Unplanned Failures],
+    BLANK ()
+)
+
+Corrective Maintenance Cost =
+SUM ( fact_machine_performance[corrective_maint_cost_usd] )
+
+Preventive Maintenance Cost =
+SUM ( fact_machine_performance[preventive_maint_cost_usd] )
+
+Corrective Cost Share % =
+DIVIDE ( [Corrective Maintenance Cost], [Total Maintenance Cost], 0 )
+
+High Risk Machines =
+CALCULATE (
+    COUNTROWS ( fact_inspection_priority ),
+    fact_inspection_priority[risk_tier] = "High Risk"
+)
+
+// --- PAGE 4: PRODUCTION & QUALITY (MONTHLY TRENDS) ---
+
+Monthly Efficiency % =
+DIVIDE (
+    SUM ( fact_production_efficiency[actual_units] ),
+    SUM ( fact_production_efficiency[planned_units] ),
+    0
+)
+
+Monthly Defect Rate % =
+DIVIDE (
+    SUM ( fact_quality_performance[total_defect_units] ),
+    SUM ( fact_quality_performance[total_units_inspected] ),
+    0
+)

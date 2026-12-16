@@ -1,0 +1,239 @@
+machine_id,machine_name,production_line,criticality,year_month_str,maintenance_type,work_order_count,labor_cost_usd,parts_cost_usd,total_cost_usd
+MCH-01,CNC Mill A1,Line-A,High,2025-01,Corrective,1,326.52,225.36,551.88
+MCH-01,CNC Mill A1,Line-A,High,2025-01,Preventive,1,90.34,214.77,305.11
+MCH-02,CNC Mill A2,Line-A,High,2025-01,Preventive,1,160.36,122.68,283.04
+MCH-03,CNC Lathe A3,Line-A,Medium,2025-01,Preventive,1,97.31,236.05,333.36
+MCH-04,Grinder A4,Line-A,Low,2025-01,Preventive,1,195.53,81.42,276.95
+MCH-05,CNC Mill B1,Line-B,High,2025-01,Corrective,2,892.08,1054.45,1946.53
+MCH-05,CNC Mill B1,Line-B,High,2025-01,Preventive,1,176.05,196.9,372.95
+MCH-06,CNC Mill B2,Line-B,High,2025-01,Corrective,2,435.89,1812.07,2247.96
+MCH-06,CNC Mill B2,Line-B,High,2025-01,Preventive,1,197.15,181.71,378.86
+MCH-07,CNC Lathe B3,Line-B,Medium,2025-01,Preventive,1,78.4,238.77,317.17
+MCH-07,CNC Lathe B3,Line-B,Medium,2025-01,Corrective,3,1313.54,3222.56,4536.1
+MCH-08,Grinder B4,Line-B,Medium,2025-01,Preventive,1,88.76,122.92,211.68
+MCH-09,CNC Mill C1,Line-C,High,2025-01,Preventive,1,122.4,120.83,243.23
+MCH-10,CNC Lathe C2,Line-C,Medium,2025-01,Preventive,1,167.95,237.9,405.85
+MCH-10,CNC Lathe C2,Line-C,Medium,2025-01,Corrective,2,780.74,1555.82,2336.56
+MCH-11,Grinder C3,Line-C,Low,2025-01,Preventive,1,168.6,254.37,422.97
+MCH-11,Grinder C3,Line-C,Low,2025-01,Corrective,2,470.04,1247.66,1717.7
+MCH-12,CNC Mill C4,Line-C,Low,2025-01,Preventive,1,119.28,86.78,206.06
+MCH-12,CNC Mill C4,Line-C,Low,2025-01,Corrective,1,342.57,628.76,971.33
+MCH-01,CNC Mill A1,Line-A,High,2025-02,Corrective,2,424.4,1329.41,1753.81
+MCH-01,CNC Mill A1,Line-A,High,2025-02,Preventive,1,172.38,84.7,257.08
+MCH-02,CNC Mill A2,Line-A,High,2025-02,Preventive,1,94.07,183.32,277.39
+MCH-03,CNC Lathe A3,Line-A,Medium,2025-02,Preventive,1,162.36,224.24,386.6
+MCH-04,Grinder A4,Line-A,Low,2025-02,Preventive,1,90.54,196.15,286.69
+MCH-04,Grinder A4,Line-A,Low,2025-02,Corrective,1,164.12,862.53,1026.65
+MCH-05,CNC Mill B1,Line-B,High,2025-02,Corrective,1,237.2,616.37,853.57
+MCH-05,CNC Mill B1,Line-B,High,2025-02,Preventive,1,127.02,89.11,216.13
+MCH-06,CNC Mill B2,Line-B,High,2025-02,Corrective,2,963.08,922.65,1885.73
+MCH-06,CNC Mill B2,Line-B,High,2025-02,Preventive,1,102.59,202.26,304.85
+MCH-07,CNC Lathe B3,Line-B,Medium,2025-02,Preventive,1,89.7,157.08,246.78
+MCH-08,Grinder B4,Line-B,Medium,2025-02,Corrective,1,92.35,1385.47,1477.82
+MCH-08,Grinder B4,Line-B,Medium,2025-02,Preventive,1,105.12,142.2,247.32
+MCH-09,CNC Mill C1,Line-C,High,2025-02,Corrective,2,811.77,2109.24,2921.01
+MCH-09,CNC Mill C1,Line-C,High,2025-02,Preventive,1,131.29,182.84,314.13
+MCH-10,CNC Lathe C2,Line-C,Medium,2025-02,Preventive,1,97.19,255.62,352.81
+MCH-11,Grinder C3,Line-C,Low,2025-02,Preventive,1,120.06,84.38,204.44
+MCH-11,Grinder C3,Line-C,Low,2025-02,Corrective,1,224.06,535.15,759.21
+MCH-12,CNC Mill C4,Line-C,Low,2025-02,Corrective,1,92.43,490.34,582.77
+MCH-12,CNC Mill C4,Line-C,Low,2025-02,Preventive,1,152.55,161.48,314.03
+MCH-01,CNC Mill A1,Line-A,High,2025-03,Corrective,2,315.53,913.94,1229.47
+MCH-01,CNC Mill A1,Line-A,High,2025-03,Preventive,1,180.85,188.4,369.25
+MCH-02,CNC Mill A2,Line-A,High,2025-03,Preventive,1,161.54,221.05,382.59
+MCH-02,CNC Mill A2,Line-A,High,2025-03,Corrective,1,252.66,455.86,708.52
+MCH-03,CNC Lathe A3,Line-A,Medium,2025-03,Preventive,1,119.35,195.17,314.52
+MCH-04,Grinder A4,Line-A,Low,2025-03,Preventive,1,164.62,223.75,388.37
+MCH-05,CNC Mill B1,Line-B,High,2025-03,Preventive,1,130.06,199.19,329.25
+MCH-05,CNC Mill B1,Line-B,High,2025-03,Corrective,1,458.65,882.16,1340.81
+MCH-06,CNC Mill B2,Line-B,High,2025-03,Corrective,4,2424.7,2060.73,4485.43
+MCH-06,CNC Mill B2,Line-B,High,2025-03,Preventive,1,174.43,112.33,286.76
+MCH-07,CNC Lathe B3,Line-B,Medium,2025-03,Preventive,1,206.17,163.54,369.71
+MCH-07,CNC Lathe B3,Line-B,Medium,2025-03,Corrective,1,124.41,945.56,1069.97
+MCH-08,Grinder B4,Line-B,Medium,2025-03,Preventive,1,119.42,255.02,374.44
+MCH-09,CNC Mill C1,Line-C,High,2025-03,Corrective,1,350.69,611.64,962.33
+MCH-09,CNC Mill C1,Line-C,High,2025-03,Preventive,1,210.09,140.65,350.74
+MCH-10,CNC Lathe C2,Line-C,Medium,2025-03,Preventive,1,94.54,191.76,286.3
+MCH-10,CNC Lathe C2,Line-C,Medium,2025-03,Corrective,2,571.26,2058.22,2629.48
+MCH-11,Grinder C3,Line-C,Low,2025-03,Corrective,3,619.35,2857.87,3477.22
+MCH-11,Grinder C3,Line-C,Low,2025-03,Preventive,1,158.5,189.88,348.38
+MCH-12,CNC Mill C4,Line-C,Low,2025-03,Preventive,1,112.19,204.82,317.01
+MCH-01,CNC Mill A1,Line-A,High,2025-04,Preventive,1,102.97,250.38,353.35
+MCH-01,CNC Mill A1,Line-A,High,2025-04,Corrective,2,213.97,1800.58,2014.55
+MCH-02,CNC Mill A2,Line-A,High,2025-04,Preventive,1,131.15,128.23,259.38
+MCH-02,CNC Mill A2,Line-A,High,2025-04,Corrective,2,392.39,1843.34,2235.73
+MCH-03,CNC Lathe A3,Line-A,Medium,2025-04,Preventive,1,132.2,203.29,335.49
+MCH-04,Grinder A4,Line-A,Low,2025-04,Corrective,2,776.35,1197.79,1974.14
+MCH-04,Grinder A4,Line-A,Low,2025-04,Preventive,1,167.02,217.54,384.56
+MCH-05,CNC Mill B1,Line-B,High,2025-04,Corrective,2,873.38,2057.51,2930.89
+MCH-05,CNC Mill B1,Line-B,High,2025-04,Preventive,1,111.23,126.85,238.08
+MCH-06,CNC Mill B2,Line-B,High,2025-04,Preventive,1,190.65,122.72,313.37
+MCH-06,CNC Mill B2,Line-B,High,2025-04,Corrective,3,476.11,3089.87,3565.98
+MCH-07,CNC Lathe B3,Line-B,Medium,2025-04,Preventive,1,170.21,124.29,294.5
+MCH-08,Grinder B4,Line-B,Medium,2025-04,Corrective,4,2620.37,2310.71,4931.08
+MCH-08,Grinder B4,Line-B,Medium,2025-04,Preventive,1,181.4,99.36,280.76
+MCH-09,CNC Mill C1,Line-C,High,2025-04,Preventive,1,145.56,213.26,358.82
+MCH-09,CNC Mill C1,Line-C,High,2025-04,Corrective,2,384.79,1675.57,2060.36
+MCH-10,CNC Lathe C2,Line-C,Medium,2025-04,Preventive,1,109.56,97.46,207.02
+MCH-10,CNC Lathe C2,Line-C,Medium,2025-04,Corrective,1,206.62,811.9,1018.52
+MCH-11,Grinder C3,Line-C,Low,2025-04,Preventive,1,143.48,241.06,384.54
+MCH-12,CNC Mill C4,Line-C,Low,2025-04,Corrective,1,260.7,999.67,1260.37
+MCH-12,CNC Mill C4,Line-C,Low,2025-04,Preventive,1,84.01,213.99,298.0
+MCH-01,CNC Mill A1,Line-A,High,2025-05,Preventive,1,105.25,184.83,290.08
+MCH-02,CNC Mill A2,Line-A,High,2025-05,Preventive,1,141.6,250.89,392.49
+MCH-03,CNC Lathe A3,Line-A,Medium,2025-05,Corrective,1,210.76,540.6,751.36
+MCH-03,CNC Lathe A3,Line-A,Medium,2025-05,Preventive,1,151.73,152.05,303.78
+MCH-04,Grinder A4,Line-A,Low,2025-05,Preventive,1,111.47,235.47,346.94
+MCH-05,CNC Mill B1,Line-B,High,2025-05,Corrective,3,1452.83,3232.79,4685.62
+MCH-05,CNC Mill B1,Line-B,High,2025-05,Preventive,1,85.39,211.27,296.66
+MCH-06,CNC Mill B2,Line-B,High,2025-05,Preventive,1,130.27,252.49,382.76
+MCH-06,CNC Mill B2,Line-B,High,2025-05,Corrective,1,348.39,773.03,1121.42
+MCH-07,CNC Lathe B3,Line-B,Medium,2025-05,Corrective,2,498.52,2161.42,2659.94
+MCH-07,CNC Lathe B3,Line-B,Medium,2025-05,Preventive,1,113.74,81.6,195.34
+MCH-08,Grinder B4,Line-B,Medium,2025-05,Corrective,2,783.82,1241.56,2025.38
+MCH-08,Grinder B4,Line-B,Medium,2025-05,Preventive,1,101.5,138.57,240.07
+MCH-09,CNC Mill C1,Line-C,High,2025-05,Corrective,1,106.78,784.14,890.92
+MCH-09,CNC Mill C1,Line-C,High,2025-05,Preventive,1,98.35,164.57,262.92
+MCH-10,CNC Lathe C2,Line-C,Medium,2025-05,Corrective,1,126.73,709.13,835.86
+MCH-10,CNC Lathe C2,Line-C,Medium,2025-05,Preventive,1,69.07,145.68,214.75
+MCH-11,Grinder C3,Line-C,Low,2025-05,Preventive,1,99.58,169.61,269.19
+MCH-12,CNC Mill C4,Line-C,Low,2025-05,Preventive,1,153.68,99.38,253.06
+MCH-01,CNC Mill A1,Line-A,High,2025-06,Corrective,2,447.42,1410.22,1857.64
+MCH-01,CNC Mill A1,Line-A,High,2025-06,Preventive,1,112.39,210.57,322.96
+MCH-02,CNC Mill A2,Line-A,High,2025-06,Preventive,1,140.13,117.59,257.72
+MCH-03,CNC Lathe A3,Line-A,Medium,2025-06,Preventive,1,98.95,200.93,299.88
+MCH-04,Grinder A4,Line-A,Low,2025-06,Corrective,2,523.35,1815.24,2338.59
+MCH-04,Grinder A4,Line-A,Low,2025-06,Preventive,1,78.12,202.41,280.53
+MCH-05,CNC Mill B1,Line-B,High,2025-06,Preventive,1,74.66,194.09,268.75
+MCH-05,CNC Mill B1,Line-B,High,2025-06,Corrective,2,542.17,1029.38,1571.55
+MCH-06,CNC Mill B2,Line-B,High,2025-06,Preventive,1,147.93,190.89,338.82
+MCH-06,CNC Mill B2,Line-B,High,2025-06,Corrective,1,556.46,1102.81,1659.27
+MCH-07,CNC Lathe B3,Line-B,Medium,2025-06,Preventive,1,92.86,205.28,298.14
+MCH-07,CNC Lathe B3,Line-B,Medium,2025-06,Corrective,1,107.4,294.52,401.92
+MCH-08,Grinder B4,Line-B,Medium,2025-06,Corrective,2,369.19,1904.39,2273.58
+MCH-08,Grinder B4,Line-B,Medium,2025-06,Preventive,1,160.5,168.42,328.92
+MCH-09,CNC Mill C1,Line-C,High,2025-06,Preventive,1,140.42,90.7,231.12
+MCH-09,CNC Mill C1,Line-C,High,2025-06,Corrective,3,1817.39,2440.41,4257.8
+MCH-10,CNC Lathe C2,Line-C,Medium,2025-06,Preventive,1,152.64,137.87,290.51
+MCH-11,Grinder C3,Line-C,Low,2025-06,Corrective,2,302.9,1966.04,2268.94
+MCH-11,Grinder C3,Line-C,Low,2025-06,Preventive,1,122.51,162.38,284.89
+MCH-12,CNC Mill C4,Line-C,Low,2025-06,Preventive,1,96.1,204.8,300.9
+MCH-12,CNC Mill C4,Line-C,Low,2025-06,Corrective,1,87.9,475.86,563.76
+MCH-01,CNC Mill A1,Line-A,High,2025-07,Corrective,1,230.26,440.02,670.28
+MCH-01,CNC Mill A1,Line-A,High,2025-07,Preventive,1,154.77,115.17,269.94
+MCH-02,CNC Mill A2,Line-A,High,2025-07,Preventive,1,166.83,99.84,266.67
+MCH-02,CNC Mill A2,Line-A,High,2025-07,Corrective,1,365.07,818.64,1183.71
+MCH-03,CNC Lathe A3,Line-A,Medium,2025-07,Corrective,1,121.44,560.13,681.57
+MCH-03,CNC Lathe A3,Line-A,Medium,2025-07,Preventive,1,131.27,171.92,303.19
+MCH-04,Grinder A4,Line-A,Low,2025-07,Corrective,2,440.9,1123.33,1564.23
+MCH-04,Grinder A4,Line-A,Low,2025-07,Preventive,1,193.92,96.37,290.29
+MCH-05,CNC Mill B1,Line-B,High,2025-07,Corrective,1,336.49,1114.8,1451.29
+MCH-05,CNC Mill B1,Line-B,High,2025-07,Preventive,1,152.8,112.05,264.85
+MCH-06,CNC Mill B2,Line-B,High,2025-07,Preventive,1,145.69,227.39,373.08
+MCH-07,CNC Lathe B3,Line-B,Medium,2025-07,Corrective,3,1265.89,2005.86,3271.75
+MCH-07,CNC Lathe B3,Line-B,Medium,2025-07,Preventive,1,80.03,203.15,283.18
+MCH-08,Grinder B4,Line-B,Medium,2025-07,Preventive,1,128.49,102.43,230.92
+MCH-08,Grinder B4,Line-B,Medium,2025-07,Corrective,2,746.26,2425.77,3172.03
+MCH-09,CNC Mill C1,Line-C,High,2025-07,Preventive,1,153.13,88.49,241.62
+MCH-09,CNC Mill C1,Line-C,High,2025-07,Corrective,1,92.85,1171.42,1264.27
+MCH-10,CNC Lathe C2,Line-C,Medium,2025-07,Preventive,1,185.44,144.4,329.84
+MCH-10,CNC Lathe C2,Line-C,Medium,2025-07,Corrective,1,77.31,894.19,971.5
+MCH-11,Grinder C3,Line-C,Low,2025-07,Corrective,2,901.14,953.78,1854.92
+MCH-11,Grinder C3,Line-C,Low,2025-07,Preventive,1,193.0,109.35,302.35
+MCH-12,CNC Mill C4,Line-C,Low,2025-07,Preventive,1,98.96,198.95,297.91
+MCH-01,CNC Mill A1,Line-A,High,2025-08,Corrective,1,470.25,1167.56,1637.81
+MCH-01,CNC Mill A1,Line-A,High,2025-08,Preventive,1,178.85,155.49,334.34
+MCH-02,CNC Mill A2,Line-A,High,2025-08,Corrective,2,1143.3,1373.7,2517.0
+MCH-02,CNC Mill A2,Line-A,High,2025-08,Preventive,1,186.42,200.32,386.74
+MCH-03,CNC Lathe A3,Line-A,Medium,2025-08,Corrective,2,799.99,1100.38,1900.37
+MCH-03,CNC Lathe A3,Line-A,Medium,2025-08,Preventive,1,79.35,89.13,168.48
+MCH-04,Grinder A4,Line-A,Low,2025-08,Preventive,1,109.9,115.61,225.51
+MCH-05,CNC Mill B1,Line-B,High,2025-08,Preventive,1,192.06,115.3,307.36
+MCH-06,CNC Mill B2,Line-B,High,2025-08,Corrective,1,231.53,802.19,1033.72
+MCH-06,CNC Mill B2,Line-B,High,2025-08,Preventive,1,167.06,213.98,381.04
+MCH-07,CNC Lathe B3,Line-B,Medium,2025-08,Preventive,1,129.57,232.02,361.59
+MCH-07,CNC Lathe B3,Line-B,Medium,2025-08,Corrective,1,597.09,533.78,1130.87
+MCH-08,Grinder B4,Line-B,Medium,2025-08,Preventive,1,100.46,201.88,302.34
+MCH-09,CNC Mill C1,Line-C,High,2025-08,Preventive,1,126.1,198.2,324.3
+MCH-09,CNC Mill C1,Line-C,High,2025-08,Corrective,3,1326.21,3031.83,4358.04
+MCH-10,CNC Lathe C2,Line-C,Medium,2025-08,Corrective,3,424.97,2072.92,2497.89
+MCH-10,CNC Lathe C2,Line-C,Medium,2025-08,Preventive,1,164.08,125.39,289.47
+MCH-11,Grinder C3,Line-C,Low,2025-08,Corrective,2,1113.1,1241.31,2354.41
+MCH-11,Grinder C3,Line-C,Low,2025-08,Preventive,1,195.78,156.61,352.39
+MCH-12,CNC Mill C4,Line-C,Low,2025-08,Preventive,1,104.42,194.92,299.34
+MCH-12,CNC Mill C4,Line-C,Low,2025-08,Corrective,1,189.5,577.66,767.16
+MCH-01,CNC Mill A1,Line-A,High,2025-09,Preventive,1,145.17,196.95,342.12
+MCH-02,CNC Mill A2,Line-A,High,2025-09,Preventive,1,96.95,259.03,355.98
+MCH-02,CNC Mill A2,Line-A,High,2025-09,Corrective,1,350.96,453.9,804.86
+MCH-03,CNC Lathe A3,Line-A,Medium,2025-09,Preventive,1,205.48,225.37,430.85
+MCH-04,Grinder A4,Line-A,Low,2025-09,Preventive,1,212.18,198.03,410.21
+MCH-05,CNC Mill B1,Line-B,High,2025-09,Preventive,1,148.63,88.87,237.5
+MCH-06,CNC Mill B2,Line-B,High,2025-09,Corrective,1,276.5,1291.58,1568.08
+MCH-06,CNC Mill B2,Line-B,High,2025-09,Preventive,1,146.86,165.94,312.8
+MCH-07,CNC Lathe B3,Line-B,Medium,2025-09,Corrective,5,2022.55,3299.65,5322.2
+MCH-07,CNC Lathe B3,Line-B,Medium,2025-09,Preventive,1,148.1,208.0,356.1
+MCH-08,Grinder B4,Line-B,Medium,2025-09,Preventive,1,71.76,242.47,314.23
+MCH-09,CNC Mill C1,Line-C,High,2025-09,Preventive,1,128.29,184.14,312.43
+MCH-09,CNC Mill C1,Line-C,High,2025-09,Corrective,2,796.6,1442.42,2239.02
+MCH-10,CNC Lathe C2,Line-C,Medium,2025-09,Preventive,1,152.44,252.15,404.59
+MCH-10,CNC Lathe C2,Line-C,Medium,2025-09,Corrective,2,694.6,1964.49,2659.09
+MCH-11,Grinder C3,Line-C,Low,2025-09,Corrective,2,548.95,2437.91,2986.86
+MCH-11,Grinder C3,Line-C,Low,2025-09,Preventive,1,94.46,151.26,245.72
+MCH-12,CNC Mill C4,Line-C,Low,2025-09,Preventive,1,109.84,242.53,352.37
+MCH-01,CNC Mill A1,Line-A,High,2025-10,Preventive,1,199.77,228.37,428.14
+MCH-02,CNC Mill A2,Line-A,High,2025-10,Preventive,1,137.32,110.19,247.51
+MCH-03,CNC Lathe A3,Line-A,Medium,2025-10,Corrective,1,149.63,559.93,709.56
+MCH-03,CNC Lathe A3,Line-A,Medium,2025-10,Preventive,1,151.98,201.44,353.42
+MCH-04,Grinder A4,Line-A,Low,2025-10,Preventive,1,161.0,197.99,358.99
+MCH-05,CNC Mill B1,Line-B,High,2025-10,Preventive,1,177.66,235.64,413.3
+MCH-05,CNC Mill B1,Line-B,High,2025-10,Corrective,4,1343.12,3318.17,4661.29
+MCH-06,CNC Mill B2,Line-B,High,2025-10,Preventive,1,90.27,111.98,202.25
+MCH-07,CNC Lathe B3,Line-B,Medium,2025-10,Corrective,1,272.3,777.66,1049.96
+MCH-07,CNC Lathe B3,Line-B,Medium,2025-10,Preventive,1,130.24,243.55,373.79
+MCH-08,Grinder B4,Line-B,Medium,2025-10,Preventive,1,133.87,219.21,353.08
+MCH-09,CNC Mill C1,Line-C,High,2025-10,Preventive,1,97.53,80.76,178.29
+MCH-10,CNC Lathe C2,Line-C,Medium,2025-10,Corrective,1,312.98,1195.23,1508.21
+MCH-10,CNC Lathe C2,Line-C,Medium,2025-10,Preventive,1,141.87,239.27,381.14
+MCH-11,Grinder C3,Line-C,Low,2025-10,Corrective,1,124.08,765.3,889.38
+MCH-11,Grinder C3,Line-C,Low,2025-10,Preventive,1,153.22,230.25,383.47
+MCH-12,CNC Mill C4,Line-C,Low,2025-10,Preventive,1,92.51,86.33,178.84
+MCH-01,CNC Mill A1,Line-A,High,2025-11,Preventive,1,128.52,87.95,216.47
+MCH-01,CNC Mill A1,Line-A,High,2025-11,Corrective,1,60.03,1004.86,1064.89
+MCH-02,CNC Mill A2,Line-A,High,2025-11,Preventive,1,83.01,89.41,172.42
+MCH-03,CNC Lathe A3,Line-A,Medium,2025-11,Preventive,1,102.24,108.92,211.16
+MCH-04,Grinder A4,Line-A,Low,2025-11,Preventive,1,184.62,170.66,355.28
+MCH-05,CNC Mill B1,Line-B,High,2025-11,Preventive,1,137.15,80.94,218.09
+MCH-06,CNC Mill B2,Line-B,High,2025-11,Preventive,1,96.84,118.25,215.09
+MCH-07,CNC Lathe B3,Line-B,Medium,2025-11,Corrective,2,816.34,1501.44,2317.78
+MCH-07,CNC Lathe B3,Line-B,Medium,2025-11,Preventive,1,143.71,174.32,318.03
+MCH-08,Grinder B4,Line-B,Medium,2025-11,Corrective,3,1082.34,1969.57,3051.91
+MCH-08,Grinder B4,Line-B,Medium,2025-11,Preventive,1,79.46,97.97,177.43
+MCH-09,CNC Mill C1,Line-C,High,2025-11,Preventive,1,104.98,183.87,288.85
+MCH-10,CNC Lathe C2,Line-C,Medium,2025-11,Preventive,1,126.73,108.94,235.67
+MCH-11,Grinder C3,Line-C,Low,2025-11,Corrective,1,669.27,1101.16,1770.43
+MCH-11,Grinder C3,Line-C,Low,2025-11,Preventive,1,92.7,253.84,346.54
+MCH-12,CNC Mill C4,Line-C,Low,2025-11,Corrective,4,1045.48,3431.97,4477.45
+MCH-12,CNC Mill C4,Line-C,Low,2025-11,Preventive,1,103.46,83.18,186.64
+MCH-01,CNC Mill A1,Line-A,High,2025-12,Preventive,1,157.14,130.87,288.01
+MCH-01,CNC Mill A1,Line-A,High,2025-12,Corrective,2,647.79,1130.67,1778.46
+MCH-02,CNC Mill A2,Line-A,High,2025-12,Preventive,1,108.85,211.5,320.35
+MCH-02,CNC Mill A2,Line-A,High,2025-12,Corrective,2,690.64,1216.03,1906.67
+MCH-03,CNC Lathe A3,Line-A,Medium,2025-12,Corrective,3,452.6,1626.45,2079.05
+MCH-03,CNC Lathe A3,Line-A,Medium,2025-12,Preventive,1,181.22,147.12,328.34
+MCH-04,Grinder A4,Line-A,Low,2025-12,Corrective,1,176.65,1103.66,1280.31
+MCH-04,Grinder A4,Line-A,Low,2025-12,Preventive,1,122.57,174.05,296.62
+MCH-05,CNC Mill B1,Line-B,High,2025-12,Preventive,1,89.28,126.86,216.14
+MCH-06,CNC Mill B2,Line-B,High,2025-12,Corrective,2,463.1,1618.31,2081.41
+MCH-06,CNC Mill B2,Line-B,High,2025-12,Preventive,1,119.38,221.93,341.31
+MCH-07,CNC Lathe B3,Line-B,Medium,2025-12,Corrective,4,1239.63,3489.24,4728.87
+MCH-07,CNC Lathe B3,Line-B,Medium,2025-12,Preventive,1,146.9,94.24,241.14
+MCH-08,Grinder B4,Line-B,Medium,2025-12,Preventive,1,207.93,257.31,465.24
+MCH-08,Grinder B4,Line-B,Medium,2025-12,Corrective,1,230.47,1092.62,1323.09
+MCH-09,CNC Mill C1,Line-C,High,2025-12,Preventive,1,137.34,205.71,343.05
+MCH-09,CNC Mill C1,Line-C,High,2025-12,Corrective,1,70.21,1161.62,1231.83
+MCH-10,CNC Lathe C2,Line-C,Medium,2025-12,Preventive,1,103.73,118.19,221.92
+MCH-10,CNC Lathe C2,Line-C,Medium,2025-12,Corrective,1,348.54,419.51,768.05
+MCH-11,Grinder C3,Line-C,Low,2025-12,Preventive,1,207.38,130.2,337.58
+MCH-11,Grinder C3,Line-C,Low,2025-12,Corrective,1,238.79,1348.18,1586.97
+MCH-12,CNC Mill C4,Line-C,Low,2025-12,Corrective,1,295.0,724.09,1019.09
+MCH-12,CNC Mill C4,Line-C,Low,2025-12,Preventive,1,95.03,152.66,247.69
