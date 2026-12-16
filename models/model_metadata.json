@@ -1,0 +1,128 @@
+{
+  "best_model_name": "Gradient Boosting",
+  "feature_columns": [
+    "product_type",
+    "air_temp_k",
+    "process_temp_k",
+    "rotational_speed_rpm",
+    "torque_nm",
+    "tool_wear_min",
+    "temp_diff_k",
+    "power_w",
+    "overstrain_index"
+  ],
+  "default_threshold": 0.5,
+  "optimal_f1_threshold": 0.38,
+  "holdout_metrics_default_0_50": {
+    "threshold": 0.5,
+    "precision": 0.9483,
+    "recall": 0.8088,
+    "f1_score": 0.873,
+    "roc_auc": 0.973,
+    "pr_auc": 0.8983,
+    "tn": 1929,
+    "fp": 3,
+    "fn": 13,
+    "tp": 55
+  },
+  "holdout_metrics_optimal_f1": {
+    "threshold": 0.38,
+    "precision": 0.9492,
+    "recall": 0.8235,
+    "f1_score": 0.8819,
+    "roc_auc": 0.973,
+    "pr_auc": 0.8983,
+    "tn": 1929,
+    "fp": 3,
+    "fn": 12,
+    "tp": 56
+  },
+  "model_comparison": [
+    {
+      "model": "Gradient Boosting",
+      "cv_pr_auc_mean": 0.8829,
+      "cv_roc_auc_mean": 0.9794,
+      "test_pr_auc": 0.8983,
+      "test_roc_auc": 0.973,
+      "test_precision": 0.9483,
+      "test_recall": 0.8088,
+      "test_f1": 0.873
+    },
+    {
+      "model": "Random Forest",
+      "cv_pr_auc_mean": 0.8849,
+      "cv_roc_auc_mean": 0.9796,
+      "test_pr_auc": 0.8756,
+      "test_roc_auc": 0.9772,
+      "test_precision": 0.9062,
+      "test_recall": 0.8529,
+      "test_f1": 0.8788
+    },
+    {
+      "model": "Decision Tree",
+      "cv_pr_auc_mean": 0.8415,
+      "cv_roc_auc_mean": 0.9462,
+      "test_pr_auc": 0.8494,
+      "test_roc_auc": 0.9498,
+      "test_precision": 0.3425,
+      "test_recall": 0.9118,
+      "test_f1": 0.498
+    },
+    {
+      "model": "Logistic Regression",
+      "cv_pr_auc_mean": 0.4586,
+      "cv_roc_auc_mean": 0.9233,
+      "test_pr_auc": 0.4297,
+      "test_roc_auc": 0.9385,
+      "test_precision": 0.1791,
+      "test_recall": 0.8824,
+      "test_f1": 0.2978
+    }
+  ],
+  "shap_feature_importance": [
+    {
+      "feature": "tool_wear_min",
+      "mean_abs_shap": 0.5544
+    },
+    {
+      "feature": "rotational_speed_rpm",
+      "mean_abs_shap": 0.5331
+    },
+    {
+      "feature": "temp_diff_k",
+      "mean_abs_shap": 0.3798
+    },
+    {
+      "feature": "power_w",
+      "mean_abs_shap": 0.2303
+    },
+    {
+      "feature": "overstrain_index",
+      "mean_abs_shap": 0.1844
+    },
+    {
+      "feature": "torque_nm",
+      "mean_abs_shap": 0.1589
+    },
+    {
+      "feature": "process_temp_k",
+      "mean_abs_shap": 0.0681
+    },
+    {
+      "feature": "air_temp_k",
+      "mean_abs_shap": 0.0457
+    },
+    {
+      "feature": "product_type_L",
+      "mean_abs_shap": 0.039
+    },
+    {
+      "feature": "product_type_H",
+      "mean_abs_shap": 0.0128
+    },
+    {
+      "feature": "product_type_M",
+      "mean_abs_shap": 0.0044
+    }
+  ]
+}
